@@ -26,9 +26,7 @@ The image can then be deployed to any Docker environment and executable as a con
 
 - [Top 5 differences](https://www.adminschoice.com/containers-vs-vms-top-5-differences-you-must-know)
 
-<p align="center">
-<img src="images/container-vs-vms.png" width=800 >
-</p>
+![](https://i2.wp.com/www.adminschoice.com/wp-content/uploads/2018/06/vm-structure.png)
 
 - Other differences traditional system vs Docker
 
@@ -318,4 +316,4 @@ Inside nginx folder, should be located a error.log file. Open to see the last li
 ```
 $ root@d44b14a29991:/var/log/nginx/# tail -f error.log
 ```
-![](https://i2.wp.com/www.adminschoice.com/wp-content/uploads/2018/06/vm-structure.png)
+
