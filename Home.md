@@ -26,14 +26,11 @@ The image can then be deployed to any Docker environment and executable as a con
 
 - [Top 5 differences](https://www.adminschoice.com/containers-vs-vms-top-5-differences-you-must-know)
 
-![](https://i2.wp.com/www.adminschoice.com/wp-content/uploads/2018/06/vm-structure.png)
+![](https://github.com/ingdicath/ft_server/blob/master/images/container-vs-vms.png)
 
 - Other differences traditional system vs Docker
 
-<p align="center">
-<img src="images/table.png" width=800 >
-</p>
-
+![](https://github.com/ingdicath/ft_server/blob/master/images/table.png)
 
 ## Useful links 
 
